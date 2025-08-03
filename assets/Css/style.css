@@ -1,0 +1,283 @@
+/* style.css - style global */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: white;      /* fond blanc */
+  color: #9a9494;                  /* texte gris foncé */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+a {
+  color: #1d4ed8;               /* bleu accessible */
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Barre de navigation (navbar) */
+nav {
+  background-color: #f9fafb;    /* gris très clair */
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  border-bottom: 1px solid #ddd;
+}
+
+nav a {
+  font-weight: 600;
+}
+
+nav span {
+  margin-left: auto;
+  font-style: italic;
+  color: #555;
+}
+
+/* Conteneur principal */
+.main {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Titres */
+h1, h2, h3 {
+  margin-bottom: 1rem;
+  color: #f0ebeb;
+}
+
+/* Tableaux */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 2rem;
+  font-size: 0.95rem;
+}
+
+table th, table td {
+  padding: 0.75rem 1rem;
+  border: 1px solid #ccc;
+  text-align: left;
+}
+
+table th {
+  background-color: #e5e7eb;  /* gris clair */
+}
+
+/* Boutons */
+.btn {
+  display: inline-block;
+  padding: 0.4rem 1rem;
+  border-radius: 5px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: background-color 0.3s ease;
+  text-align: center;
+}
+
+.btn-add {
+  background-color: #2563eb;  /* bleu */
+  color: white;
+}
+
+.btn-add:hover {
+  background-color: #1d4ed8;
+}
+
+.btn-edit {
+  background-color: #f59e0b;  /* orange */
+  color: white;
+}
+
+.btn-edit:hover {
+  background-color: #b45309;
+}
+
+.btn-delete {
+  background-color: #ef4444;  /* rouge */
+  color: white;
+}
+
+.btn-delete:hover {
+  background-color: #b91c1c;
+}
+
+/* Cartes du dashboard */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.card {
+  background-color: #f9fafb;  /* gris très clair */
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.card h3 {
+  margin-bottom: 0.5rem;
+  color: #111;
+}
+
+.card p {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #2563eb;
+}
+.patient-card {
+    max-width: 600px;
+    margin: 2rem auto;
+    background: #fff;
+    padding: 1.8rem 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+
+.patient-card h2 {
+    margin-bottom: 1rem;
+    color: #1d4ed8; /* bleu doux */
+    border-bottom: 2px solid #1d4ed8;
+    padding-bottom: 0.5rem;
+}
+
+.patient-section {
+    margin-bottom: 1.5rem;
+}
+
+.patient-section h3 {
+    color: #2563eb;
+    margin-bottom: 0.6rem;
+    font-size: 1.1rem;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 0.3rem;
+}
+
+.patient-section p {
+    font-size: 1rem;
+    line-height: 1.4;
+    margin: 0.3rem 0;
+}
+.patient-card {
+    max-width: 600px;
+    margin: 2rem auto;
+    background: #fff;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+
+.patient-card h2 {
+    text-align: center;
+    color: #1d4ed8;
+    margin-bottom: 1.5rem;
+}
+
+.patient-section {
+    margin-bottom: 1.5rem;
+}
+
+.patient-section h3 {
+    color: #2563eb;
+    margin-bottom: 0.6rem;
+    font-size: 1.1rem;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 0.3rem;
+}
+
+.patient-section p {
+    font-size: 1rem;
+    line-height: 1.4;
+    margin: 0.3rem 0;
+}
+
+.btn-retour {
+    background-color: #1d4ed8;
+    color: #fff;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: background 0.3s ease;
+}
+
+.btn-retour:hover {
+    background-color: #1e40af;
+}
+.btn-imprimer {
+  background-color: #059669;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+.btn-imprimer:hover {
+  background-color: #047857;
+}
+
+@media print {
+  .btn-imprimer, .btn-retour {
+    display: none;
+  }
+}
+.photo-patient {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.photo-patient img {
+  max-width: 150px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+.patient-photo {
+    display: block;
+    max-width: 150px;
+    margin: 0 auto 1rem auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+.patient-photo-wrapper {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    max-width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.patient-photo {
+    max-width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.no-photo {
+    color: #888;
+    font-style: italic;
+}
